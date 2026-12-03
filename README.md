@@ -16,31 +16,31 @@
 ### 👷 Check out what I'm currently working on
 
 - [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
+- [fam007e/fun007](https://github.com/fam007e/fun007) - Many fun scripts and own config dot files. Watch about `sys-admin` part here ↓
+- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
 - [fam007e/mihonQT](https://github.com/fam007e/mihonQT) - An attempt to make `mihon` inspired from @mihonapp manga reader in QT for direct desktop/laptop use which is OS agnostic i.e. capable of running in `macos`, `linux` and `windows 7`(onwards).
 - [fam007e/sh2600-triga-simulator-lab](https://github.com/fam007e/sh2600-triga-simulator-lab) - KTH SH2600 Reactor Physics exercises using a patched JSI TRIGA Mark II research reactor simulator, datasets, figures, and report
-- [fam007e/fun007](https://github.com/fam007e/fun007) - Many fun scripts and own config dot files. Watch about `sys-admin` part here ↓
-- [fam007e/receipts](https://github.com/fam007e/receipts) - You are what you do. Take `receipts`
 ### 🌱 My latest projects
 
+- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
 - [fam007e/sh2600-triga-simulator-lab](https://github.com/fam007e/sh2600-triga-simulator-lab) - KTH SH2600 Reactor Physics exercises using a patched JSI TRIGA Mark II research reactor simulator, datasets, figures, and report
 - [fam007e/trove](https://github.com/fam007e/trove) - Android file manager
 - [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
-- [fam007e/grub-theme-template](https://github.com/fam007e/grub-theme-template) - Configurable GRUB2 boot theme — swap fonts, background, colors, and menu layout via a single config file. No hand-editing theme.txt, no pre-baked .pf2 fonts required.
 ### 🔨 My recent Pull Requests
 
+- [edit: minor dot file robustness and patched fonts](https://github.com/fam007e/fun007/pull/9) on [fam007e/fun007](https://github.com/fam007e/fun007)
 - [JS sources: Keyoapp templates &#43; 9 new en sources](https://github.com/fam007e/extensions-source/pull/8) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 - [JS sources: MangaThemesia template &#43; 12 new en sources](https://github.com/fam007e/extensions-source/pull/7) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 - [JS sources: 14 new Madara en sources &#43; template date/title/pagination fixes](https://github.com/fam007e/extensions-source/pull/6) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 - [fix(release): use ISPP emit syntax {#VERSION} in the Inno script](https://github.com/fam007e/mihonQT/pull/21) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
-- [ci(release): Windows installer &#43; real VC runtime &#43; correct devtools prune](https://github.com/fam007e/mihonQT/pull/20) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 ### ⭐ Recent Stars
 
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity &#43; infrastructure attack matrices.
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator.
 - [storytold/deckcraft](https://github.com/storytold/deckcraft) - DeckCraft: presentations and slide shows; an open-source, clean-room presentation app in pure Rust. Part of the ArtCraft Crafting Apps.
 - [storytold/wordcraft](https://github.com/storytold/wordcraft) - WordCraft: an open-source, clean-room word processor in pure Rust
-- [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
-- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
 ### 📫 How to reach me:
   - Youtube   : <https://www.youtube.com/channel/UC0opCSTihsVYiv8QNIgQ4JA>
   - Twitch    : <https://www.twitch.tv/fam007e>
