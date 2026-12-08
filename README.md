@@ -15,11 +15,11 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [fam007e/vcfmerger](https://github.com/fam007e/vcfmerger) - A Python utility to merge and deduplicate VCF (vCard) contact files.
 - [fam007e/examquest](https://github.com/fam007e/examquest) - High-performance dashboard for CAIE &amp; Edexcel past papers. Features real-time filtering, automated merging, and a premium UI.
 - [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
 - [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
 - [fam007e/fun007](https://github.com/fam007e/fun007) - Many fun scripts and own config dot files. Watch about `sys-admin` part here ↓
-- [fam007e/mihonQT](https://github.com/fam007e/mihonQT) - An attempt to make `mihon` inspired from @mihonapp manga reader in QT for direct desktop/laptop use which is OS agnostic i.e. capable of running in `macos`, `linux` and `windows 7`(onwards).
 ### 🌱 My latest projects
 
 - [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
@@ -29,11 +29,11 @@
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
 ### 🔨 My recent Pull Requests
 
+- [Fix silent data loss, correct dedup semantics, harden CLI and release](https://github.com/fam007e/vcfmerger/pull/8) on [fam007e/vcfmerger](https://github.com/fam007e/vcfmerger)
 - [Fix/review hardening](https://github.com/fam007e/examquest/pull/50) on [fam007e/examquest](https://github.com/fam007e/examquest)
 - [edit: minor dot file robustness and patched fonts](https://github.com/fam007e/fun007/pull/9) on [fam007e/fun007](https://github.com/fam007e/fun007)
 - [JS sources: Keyoapp templates &#43; 9 new en sources](https://github.com/fam007e/extensions-source/pull/8) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 - [JS sources: MangaThemesia template &#43; 12 new en sources](https://github.com/fam007e/extensions-source/pull/7) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
-- [JS sources: 14 new Madara en sources &#43; template date/title/pagination fixes](https://github.com/fam007e/extensions-source/pull/6) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 ### ⭐ Recent Stars
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
