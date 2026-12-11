@@ -15,11 +15,11 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [fam007e/mihonQT](https://github.com/fam007e/mihonQT) - An attempt to make `mihon` inspired from @mihonapp manga reader in QT for direct desktop/laptop use which is OS agnostic i.e. capable of running in `macos`, `linux` and `windows 7`(onwards).
+- [fam007e/hold](https://github.com/fam007e/hold) - Track, manage, and apply pressure to **pending life events** where the user is waiting on another party (company, institution, person).   The app acts as an external memory &#43; escalation engine for “in-between” states.
+- [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
 - [fam007e/vcfmerger](https://github.com/fam007e/vcfmerger) - A Python utility to merge and deduplicate VCF (vCard) contact files.
 - [fam007e/examquest](https://github.com/fam007e/examquest) - High-performance dashboard for CAIE &amp; Edexcel past papers. Features real-time filtering, automated merging, and a premium UI.
-- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
-- [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
-- [fam007e/fun007](https://github.com/fam007e/fun007) - Many fun scripts and own config dot files. Watch about `sys-admin` part here ↓
 ### 🌱 My latest projects
 
 - [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
@@ -29,11 +29,11 @@
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
 ### 🔨 My recent Pull Requests
 
-- [Fix silent data loss, correct dedup semantics, harden CLI and release](https://github.com/fam007e/vcfmerger/pull/8) on [fam007e/vcfmerger](https://github.com/fam007e/vcfmerger)
-- [Fix/review hardening](https://github.com/fam007e/examquest/pull/50) on [fam007e/examquest](https://github.com/fam007e/examquest)
-- [edit: minor dot file robustness and patched fonts](https://github.com/fam007e/fun007/pull/9) on [fam007e/fun007](https://github.com/fam007e/fun007)
-- [JS sources: Keyoapp templates &#43; 9 new en sources](https://github.com/fam007e/extensions-source/pull/8) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
-- [JS sources: MangaThemesia template &#43; 12 new en sources](https://github.com/fam007e/extensions-source/pull/7) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
+- [Prepare v0.6.0-alpha: version, What&#39;s New, docs and a trust-list fix](https://github.com/fam007e/mihonQT/pull/23) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
+- [Page contract for reader pages; alphabetical, refreshable Extensions list](https://github.com/fam007e/mihonQT/pull/22) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
+- [JS sources: Cubari, MANGA Plus (9 languages) and VIZ](https://github.com/fam007e/extensions-source/pull/9) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
+- [fix(security): override cross-spawn and minimatch to patched versions](https://github.com/fam007e/hold/pull/63) on [fam007e/hold](https://github.com/fam007e/hold)
+- [fix(security): harden data safety, crypto, networking, and CI/PR rules](https://github.com/fam007e/trove/pull/1) on [fam007e/trove](https://github.com/fam007e/trove)
 ### ⭐ Recent Stars
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
