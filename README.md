@@ -33,7 +33,7 @@
 - [Page contract for reader pages; alphabetical, refreshable Extensions list](https://github.com/fam007e/mihonQT/pull/22) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [JS sources: Cubari, MANGA Plus (9 languages) and VIZ](https://github.com/fam007e/extensions-source/pull/9) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 - [fix(security): override cross-spawn and minimatch to patched versions](https://github.com/fam007e/hold/pull/63) on [fam007e/hold](https://github.com/fam007e/hold)
-- [fix(security): harden data safety, crypto, networking, and CI/PR rules](https://github.com/fam007e/trove/pull/1) on [fam007e/trove](https://github.com/fam007e/trove)
+- [fix(security): harden data safety, crypto, networking and CI; add cleaner tools](https://github.com/fam007e/trove/pull/1) on [fam007e/trove](https://github.com/fam007e/trove)
 ### ⭐ Recent Stars
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
