@@ -29,17 +29,17 @@
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
 ### 🔨 My recent Pull Requests
 
+- [feat: Aniyomi extension compatibility (Animetail source API)](https://github.com/fam007e/BDIX-ftp-server-CloudStream/pull/1) on [fam007e/BDIX-ftp-server-CloudStream](https://github.com/fam007e/BDIX-ftp-server-CloudStream)
 - [Prepare v0.6.0-alpha: version, What&#39;s New, docs and a trust-list fix](https://github.com/fam007e/mihonQT/pull/23) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [Page contract for reader pages; alphabetical, refreshable Extensions list](https://github.com/fam007e/mihonQT/pull/22) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [JS sources: Cubari, MANGA Plus (9 languages) and VIZ](https://github.com/fam007e/extensions-source/pull/9) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 - [fix(security): override cross-spawn and minimatch to patched versions](https://github.com/fam007e/hold/pull/63) on [fam007e/hold](https://github.com/fam007e/hold)
-- [fix(security): harden data safety, crypto, networking and CI; add cleaner tools](https://github.com/fam007e/trove/pull/1) on [fam007e/trove](https://github.com/fam007e/trove)
 ### ⭐ Recent Stars
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
 - [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 - [davmac314/dinit](https://github.com/davmac314/dinit) - Service monitoring / &#34;init&#34; system
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity &#43; infrastructure attack matrices.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity &#43; infrastructure attack matrices.
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 ### 📫 How to reach me:
   - Youtube   : <https://www.youtube.com/channel/UC0opCSTihsVYiv8QNIgQ4JA>
