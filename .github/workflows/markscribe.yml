@@ -14,10 +14,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Generate README
-        uses: muesli/readme-scribe@master
+        uses: muesli/readme-scribe@d2f6ab32d6b9f5b59941fe782d6c7e6499a37fe4
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
         with:
@@ -25,7 +25,7 @@ jobs:
           writeTo: 'README.md'
 
       - name: Commit README
-        uses: stefanzweifel/git-auto-commit-action@v7
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6 # v7.3.1
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
         with:
