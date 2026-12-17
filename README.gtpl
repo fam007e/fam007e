@@ -1,9 +1,11 @@
 <p align="center"><img src="https://raw.githubusercontent.com/fam007e/fam007e/main/fam007e-logo.png" /></p>
 
-[![Mastodon Follow](https://img.shields.io/mastodon/follow/112207412078401577?style=for-the-badge&label=Mastodon&logo=mastodon)](https://mastodon.social/@fam007e)
-[![Discord](https://img.shields.io/discord/1035001581298520074?color=7289DA&label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/y3PqAQEh)
-[![Twitch Status](https://img.shields.io/twitch/status/fam007e?logo=twitch&style=for-the-badge&color=0891b2&labelColor=1c1917&label=Twitch)](https://www.twitch.tv/fam007e)
-[![YouTube Subscribe](https://img.shields.io/static/v1?label=YouTube&message=Subscribe&color=red&logo=youtube&logoColor=white&style=for-the-badge)](https://www.youtube.com/channel/UC0opCSTihsVYiv8QNIgQ4JA)
+<p align="center">
+  <a href="https://mastodon.social/@fam007e"><img src="https://img.shields.io/mastodon/follow/112207412078401577?style=for-the-badge&amp;label=Mastodon&amp;logo=mastodon" alt="Mastodon Follow" height="28"></a>&nbsp;
+  <a href="https://discord.gg/y3PqAQEh"><img src="https://img.shields.io/discord/1035001581298520074?color=7289DA&amp;label=Discord&amp;logo=discord&amp;style=for-the-badge" alt="Discord" height="28"></a>&nbsp;
+  <a href="https://www.twitch.tv/fam007e"><img src="https://img.shields.io/twitch/status/fam007e?logo=twitch&amp;style=for-the-badge&amp;color=0891b2&amp;labelColor=1c1917&amp;label=Twitch" alt="Twitch Status" height="28"></a>&nbsp;
+  <a href="https://www.youtube.com/channel/UC0opCSTihsVYiv8QNIgQ4JA"><img src="https://img.shields.io/static/v1?label=YouTube&amp;message=Subscribe&amp;color=red&amp;logo=youtube&amp;logoColor=white&amp;style=for-the-badge" alt="YouTube Subscribe" height="28"></a>
+</p>
 
 ### Socials
 
