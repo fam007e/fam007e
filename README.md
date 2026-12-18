@@ -17,14 +17,14 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - Custom host block list for `AdAway`.
 - [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
 - [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
 - [fam007e/mihonQT](https://github.com/fam007e/mihonQT) - An attempt to make `mihon` inspired from @mihonapp manga reader in QT for direct desktop/laptop use which is OS agnostic i.e. capable of running in `macos`, `linux` and `windows 7`(onwards).
 - [fam007e/hold](https://github.com/fam007e/hold) - Track, manage, and apply pressure to **pending life events** where the user is waiting on another party (company, institution, person).   The app acts as an external memory &#43; escalation engine for “in-between” states.
-- [fam007e/vcfmerger](https://github.com/fam007e/vcfmerger) - A Python utility to merge and deduplicate VCF (vCard) contact files.
 ### 🌱 My latest projects
 
-- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - 
+- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - Custom host block list for `AdAway`.
 - [fam007e/sh2600-triga-simulator-lab](https://github.com/fam007e/sh2600-triga-simulator-lab) - KTH SH2600 Reactor Physics exercises using a patched JSI TRIGA Mark II research reactor simulator, datasets, figures, and report
 - [fam007e/trove](https://github.com/fam007e/trove) - Android file manager
 - [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
