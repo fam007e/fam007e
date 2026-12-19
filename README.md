@@ -17,10 +17,10 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - Custom host block list for `AdAway`.
-- [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
-- [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
 - [fam007e/mihonQT](https://github.com/fam007e/mihonQT) - An attempt to make `mihon` inspired from @mihonapp manga reader in QT for direct desktop/laptop use which is OS agnostic i.e. capable of running in `macos`, `linux` and `windows 7`(onwards).
+- [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
+- [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - Custom host block list for `AdAway`.
+- [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
 - [fam007e/hold](https://github.com/fam007e/hold) - Track, manage, and apply pressure to **pending life events** where the user is waiting on another party (company, institution, person).   The app acts as an external memory &#43; escalation engine for “in-between” states.
 ### 🌱 My latest projects
 
@@ -31,11 +31,11 @@
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
 ### 🔨 My recent Pull Requests
 
+- [In-app updater: download, verify and install a new release](https://github.com/fam007e/mihonQT/pull/25) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
+- [ci(release): sign every release with the maintainer&#39;s OpenPGP key](https://github.com/fam007e/mihonQT/pull/24) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [fix(sync): keep JNI sync classes under R8, debounce QR scanner, prep v2026.12.18](https://github.com/fam007e/securepasswd_mgmt_apk/pull/5) on [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk)
 - [feat: Aniyomi extension compatibility (Animetail source API)](https://github.com/fam007e/BDIX-ftp-server-CloudStream/pull/1) on [fam007e/BDIX-ftp-server-CloudStream](https://github.com/fam007e/BDIX-ftp-server-CloudStream)
 - [Prepare v0.6.0-alpha: version, What&#39;s New, docs and a trust-list fix](https://github.com/fam007e/mihonQT/pull/23) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
-- [Page contract for reader pages; alphabetical, refreshable Extensions list](https://github.com/fam007e/mihonQT/pull/22) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
-- [JS sources: Cubari, MANGA Plus (9 languages) and VIZ](https://github.com/fam007e/extensions-source/pull/9) on [fam007e/extensions-source](https://github.com/fam007e/extensions-source)
 ### ⭐ Recent Stars
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
