@@ -7,6 +7,10 @@
   <a href="https://www.youtube.com/channel/UC0opCSTihsVYiv8QNIgQ4JA"><img src="https://img.shields.io/static/v1?label=YouTube&amp;message=Subscribe&amp;color=red&amp;logo=youtube&amp;logoColor=white&amp;style=for-the-badge" alt="YouTube Subscribe" height="28"></a>
 </p>
 
+<p align="center">
+  <a href="https://ko-fi.com/Y8Y411GHF1"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="ko-fi"></a>
+</p>
+
 ### Socials
 
 <p align="left"> <a href="https://www.github.com/fam007e" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="www.linkedin.com/in/fam007e" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.youtube.com/@darkknightz007E" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </picture> </a> <a href="https://www.twitch.tv/fam007e" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" width="32" height="32" /> </picture> </a></p>
@@ -18,8 +22,8 @@
 ### 👷 Check out what I'm currently working on
 
 - [fam007e/mihonQT](https://github.com/fam007e/mihonQT) - An attempt to make `mihon` inspired from @mihonapp manga reader in QT for direct desktop/laptop use which is OS agnostic i.e. capable of running in `macos`, `linux` and `windows 7`(onwards).
-- [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
 - [fam007e/ublock2hosts](https://github.com/fam007e/ublock2hosts) - Custom host block list for `AdAway`.
+- [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk) - SecurePasswd MGMT for Android — Kotlin/Compose &#43; native C core. F-Droid friendly, reproducible builds. Mirror of the Codeberg repository.
 - [fam007e/DWM](https://github.com/fam007e/DWM) - DWM personal configs
 - [fam007e/hold](https://github.com/fam007e/hold) - Track, manage, and apply pressure to **pending life events** where the user is waiting on another party (company, institution, person).   The app acts as an external memory &#43; escalation engine for “in-between” states.
 ### 🌱 My latest projects
@@ -31,11 +35,11 @@
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
 ### 🔨 My recent Pull Requests
 
+- [Translations: the interface speaks Bengali, and follows the desktop&#39;s language](https://github.com/fam007e/mihonQT/pull/26) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [In-app updater: download, verify and install a new release](https://github.com/fam007e/mihonQT/pull/25) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [ci(release): sign every release with the maintainer&#39;s OpenPGP key](https://github.com/fam007e/mihonQT/pull/24) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [fix(sync): keep JNI sync classes under R8, debounce QR scanner, prep v2026.12.18](https://github.com/fam007e/securepasswd_mgmt_apk/pull/5) on [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk)
 - [feat: Aniyomi extension compatibility (Animetail source API)](https://github.com/fam007e/BDIX-ftp-server-CloudStream/pull/1) on [fam007e/BDIX-ftp-server-CloudStream](https://github.com/fam007e/BDIX-ftp-server-CloudStream)
-- [Prepare v0.6.0-alpha: version, What&#39;s New, docs and a trust-list fix](https://github.com/fam007e/mihonQT/pull/23) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 ### ⭐ Recent Stars
 
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
