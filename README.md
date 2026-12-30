@@ -35,18 +35,18 @@
 - [fam007e/narzo-50i-lineage](https://github.com/fam007e/narzo-50i-lineage) - Unlock, root &amp; install LineageOS 21 (Android 14) GSI on Realme Narzo 50i / C11 2021 (RMX3235/RMX3231, Unisoc SC9863A) — free, unbrickable, tested end-to-end on final firmware
 ### 🔨 My recent Pull Requests
 
+- [Run the memory-safety job on test changes too](https://github.com/fam007e/mihonQT/pull/28) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [Dates in the interface&#39;s language, formats shown as examples, and a quiet font log](https://github.com/fam007e/mihonQT/pull/27) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [Translations: the interface speaks Bengali, and follows the desktop&#39;s language](https://github.com/fam007e/mihonQT/pull/26) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [In-app updater: download, verify and install a new release](https://github.com/fam007e/mihonQT/pull/25) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
 - [ci(release): sign every release with the maintainer&#39;s OpenPGP key](https://github.com/fam007e/mihonQT/pull/24) on [fam007e/mihonQT](https://github.com/fam007e/mihonQT)
-- [fix(sync): keep JNI sync classes under R8, debounce QR scanner, prep v2026.12.18](https://github.com/fam007e/securepasswd_mgmt_apk/pull/5) on [fam007e/securepasswd_mgmt_apk](https://github.com/fam007e/securepasswd_mgmt_apk)
 ### ⭐ Recent Stars
 
+- [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) - SteamOS session compositing window manager
+- [ValveSoftware/steamos-compositor](https://github.com/ValveSoftware/steamos-compositor) - SteamOS session compositing window manager
+- [ValveSoftware/Proton](https://github.com/ValveSoftware/Proton) - Compatibility tool for Steam Play based on Wine and additional components
+- [GloriousEggroll/proton-ge-custom](https://github.com/GloriousEggroll/proton-ge-custom) - Compatibility tool for Steam Play based on Wine and additional components
 - [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) - Bitcoin Core integration/staging tree
-- [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver) - Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
-- [davmac314/dinit](https://github.com/davmac314/dinit) - Service monitoring / &#34;init&#34; system
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity &#43; infrastructure attack matrices.
-- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 ### 📫 How to reach me:
   - Youtube   : <https://www.youtube.com/channel/UC0opCSTihsVYiv8QNIgQ4JA>
   - Twitch    : <https://www.twitch.tv/fam007e>
